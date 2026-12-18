@@ -8,7 +8,7 @@ An all-in-one tool for automatically detecting, managing, and unlocking access t
 
 - **Version:** `5.0.0.5`
 - **Format:** `.zip` archive
- **[Download the Latest Release]()**
+ **[Download the Latest Release](https://github.com/Arma3-DLC-Unlocker-Tool/.github/releases/)**
 
 ---
 
